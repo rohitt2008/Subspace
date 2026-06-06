@@ -5,7 +5,8 @@
   "main": "dist/index.js",
   "scripts": {
     "start": "tsx src/index.ts",
-    "build": "tsc"
+    "build": "tsc",
+    "demo": "tsx src/index.ts --domain stripe.com --mock"
   },
   "dependencies": {
     "axios": "^1.7.9",
